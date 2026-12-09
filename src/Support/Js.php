@@ -8,6 +8,7 @@ use Spark\Contracts\Support\Jsonable;
 use JsonSerializable;
 use Stringable;
 use UnitEnum;
+use function Spark\Support\Traits\enum_value;
 
 class Js implements Htmlable, Stringable
 {
